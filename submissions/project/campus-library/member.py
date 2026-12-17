@@ -20,3 +20,12 @@ class Member:
 
     def can_borrow(self):
         return len(self._books) < self.max_books
+
+
+# Create Member
+asha = Member("Asha", 3)
+
+print("Name:", asha.name)
+print("Maximum books:", asha.max_books)
+print("Books:", asha.books)
+print("Can borrow:", asha.can_borrow())

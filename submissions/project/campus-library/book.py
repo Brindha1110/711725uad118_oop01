@@ -24,3 +24,20 @@ class Book:
 
     def describe(self):
         return f"{self.title} by {self.author} ({self.available} available)"
+
+
+# Create book
+book = Book("Python", "Guido", 2)
+print(book.describe())
+
+# Borrow book
+print("Borrowed:", book.borrow())
+print(book.describe())
+
+# Return book
+book.give_back()
+print(book.describe())
+
+# Create book using classmethod
+b = Book.from_line("Java;James Gosling;3")
+print(b.describe())
