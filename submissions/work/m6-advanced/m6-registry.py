@@ -3,11 +3,16 @@ class Exporter:
 
     def __init_subclass__(cls, **kwargs):
         super().__init_subclass__(**kwargs)
-        if hasattr(cls, "fmt"):
-            Exporter.registry[cls.fmt] = cls
+
+        fmt = cls.__dict__.get("fmt")
+        if fmt is not None:
+            cls.registry[fmt] = cls
 
     @classmethod
     def create(cls, fmt):
+        if fmt not in cls.registry:
+            raise ValueError(f"Unknown format: {fmt}")
+
         return cls.registry[fmt]()
 
     def export(self, rows):
