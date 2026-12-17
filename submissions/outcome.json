@@ -188,7 +188,7 @@
     {
       "module_id": "m6-advanced",
       "title": "Advanced OOP: dataclasses, enums, exceptions and design",
-      "best_percent": 65,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     }
