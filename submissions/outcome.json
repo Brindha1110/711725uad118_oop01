@@ -167,7 +167,7 @@
     {
       "module_id": "m3-inheritance",
       "title": "Inheritance",
-      "best_percent": 68,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     },
